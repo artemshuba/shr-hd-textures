@@ -10,11 +10,12 @@ The pictures are only in the [releases](https://github.com/artemshuba/shr-hd-tex
 
 ## Install
 
-1. Download the latest `SHR-HD-Textures-<version>.zip` and unpack it.
-2. Put the folder `HD Textures` into `~/Library/Application Support/SHR/Mods/`. In Finder, **Go → Go to Folder** opens that place. Create `Mods` if it is missing.
-3. Start SHR again and turn on **OPTION → Mods → HD Textures**.
+1. Download the latest `SHR-HD-Textures-<version>.zip`.
+2. Start SHR, choose **OPTION → Mods → Install Texture Pack** and pick the zip, or the folder if your browser has unpacked it.
 
-To update, replace the folder.
+SHR copies the pack to its own folder and turns **HD Textures** on, also in the middle of a game. You can delete the download afterwards. A newer version goes in the same way and replaces the old one.
+
+To do it by hand, put the folder `HD Textures` into `~/Library/Application Support/SHR/Mods/` and start SHR again.
 
 ## Progress
 
