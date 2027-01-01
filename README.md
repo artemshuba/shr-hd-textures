@@ -1,6 +1,6 @@
 # HD Textures for SHR
 
-Sharper pictures for [SHR](https://github.com/artemshuba/shr), the native macOS port of the first Silent Hill. The aim is the same town with more detail: colors, stains, signs and layout stay those of the original.
+Sharper pictures for [SHR](https://github.com/artemshuba/shr), a port of the first Silent Hill. The aim is the same town with more detail: colors, stains, signs and layout stay those of the original.
 
 ![The Horned Moon Dance sign from the disc and with HD Textures](docs/hd-textures.jpg)
 
