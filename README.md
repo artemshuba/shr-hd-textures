@@ -26,7 +26,7 @@ The pack is not finished. It covers the beginning of the game and grows with eac
 | Crash site and the first streets | Mostly done, 18 pages |
 | Alley and the nightmare | Mostly done, 7 pages |
 | Café 5to2 | Done: all 55 palettes |
-| Old Silent Hill | Begun: 57 of 170 pages have at least one new picture |
+| Old Silent Hill | Done: all 170 pages |
 | School, hospital, sewers, resort area, the other world | Not begun |
 | Harry, other characters and monsters | Not begun |
 
